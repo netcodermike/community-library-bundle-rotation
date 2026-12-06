@@ -1,0 +1,54 @@
+{
+  "bundles": [
+    {
+      "id": "atlas-4",
+      "topic": "maps",
+      "books": 4
+    },
+    {
+      "id": "atlas-6",
+      "topic": "maps",
+      "books": 6
+    },
+    {
+      "id": "birds-5",
+      "topic": "birds",
+      "books": 5
+    },
+    {
+      "id": "spare-2",
+      "topic": "poems",
+      "books": 2
+    }
+  ],
+  "requests": [
+    {
+      "id": "Juniper",
+      "topic": "maps",
+      "requested_on": "2026-12-03",
+      "min_books": 4,
+      "max_books": 6
+    },
+    {
+      "id": "Oak",
+      "topic": "maps",
+      "requested_on": "2026-12-01",
+      "min_books": 5,
+      "max_books": 8
+    },
+    {
+      "id": "Spruce",
+      "topic": "maps",
+      "requested_on": "2026-12-02",
+      "min_books": 6,
+      "max_books": 8
+    },
+    {
+      "id": "Willow",
+      "topic": "birds",
+      "requested_on": "2026-12-01",
+      "min_books": 1,
+      "max_books": 5
+    }
+  ]
+}
