@@ -53,7 +53,7 @@ def analyze(data):
             status = "assigned"
         allocations.append(dict(group=name, requested_on=received.isoformat(), topic=topic,
                                 status=status, bundle=bundle, books=books))
-    return dict(allocations=allocations, unused=sorted(available))
+    return dict(waiting_groups=[a["group"] for a in allocations if a["status"] == "waiting"], allocations=allocations, unused=sorted(available))
 
 
 def render(report):
@@ -68,4 +68,5 @@ def render(report):
         for row in report["allocations"]
     )
     lines += ["", "Unused bundles  " + (", ".join(report["unused"]) or "-")]
+    lines.append(f'Waiting groups: {report["waiting_groups"]}')
     return "\n".join(lines)
